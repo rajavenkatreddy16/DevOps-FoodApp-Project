@@ -27,15 +27,6 @@ In this **DevOps project**, I demonstrate how to **deploy a ZOMATO Clone App** u
 ### 📂 GitHub Repo Link:  
 [**ZOMATO Clone DevOps Project**](https://github.com/rajavenkatreddy16/DevOps-FoodApp-Project)
 
-## Join the WhatsApp Group for DevOps technical discussions!
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/EGw6ZlwUHZc82cA0vXFnwm) 
-
----
-
-### Feedback Request:  
-
-After deploying the app, please share your opinion on LinkedIn along with the Project link and tag me on LinkedIn. Help the video reach wider DevOps enthusiasts.
-
 ---
 
 ## Happy learning!  
